@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+
+</head>
+<body>
+
+  <div id="preloader">
+    <div class="car-animation">
+      <div class="car-body"></div>
+      <div class="wheelg front"></div>
+      <div class="wheelg back"></div>
+    </div>
+    <h2 class="loading-text">Revving Up...</h2>
+  </div>
+
+
+  <div class="look">
+  <div class="logo">
+    <img src="lukas/imgi_1_logo.png" alt="Logo" />
+  </div>
+
+  <div class="navbar" id="navbar">
+    <ul>
+      <li class="dropdown">
+        <a href="#">Home</a>
+        <ul class="dropdown-menu">
+          <li><a href="#">Home-1</a></li>
+          <li><a href="#">Home-2</a></li>
+          <li><a href="#">Home-3</a></li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <a href="#">About</a>
+      </li>
+      <li class="dropdown">
+        <a href="#">Shop</a>
+        <ul class="dropdown-menu">
+          <li><a href="#">Shop-1</a></li>
+          <li><a href="#">Shop-2</a></li>
+          <li><a href="#">Shop-3</a></li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <a href="#">Blog</a>
+        <ul class="dropdown-menu">
+          <li><a href="#">Blog-1</a></li>
+          <li><a href="#">Blog-2</a></li>
+          <li><a href="#">Blog-3</a></li>
+          <li><a href="#">Blog-4</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Gallery</a></li>
+    </ul>
+  </div>
+
+  <div class="nav-icons">
+    <a href="#"><i class="fas fa-shopping-cart"></i><span id="cart-count">0</span></a>
+    <a href="checkout.html"><i class="fas fa-shopping-bag"></i></a>
+    <a href="#"><i class="fas fa-store"></i></a>
+  </div>
+  <div class="cart-dropdown" id="cart-dropdown">
+    <div class="cart-header">
+      <h3>My Cart</h3>
+      <button class="close-cart" id="close-cart">&times;</button>
+    </div>
+    
+    <div class="cart-content" id="cart-content">
+      <div class="cart-items-container">
+        <ul id="cart-items"></ul>
+        <div class="empty-cart" id="empty-cart">
+          <i class="fas fa-shopping-cart"></i>
+          <p>Your cart is empty</p>
+          <span>Add some products to get started</span>
+        </div>
+      </div>
+      
+      <div class="cart-summary" id="cart-summary">
+        <div class="cart-total">
+          <span>Subtotal:</span>
+          <span id="cart-subtotal">$0.00</span>
+        </div>
+        <div class="cart-total">
+          <span>Total:</span>
+          <span id="cart-total">$0.00</span>
+        </div>
+        <button class="checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-toggle" id="menu-toggle">
+    <i class="fas fa-bars"></i>
+  </div>
+</div>
+
+
+
+
+<div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+
+  <div class="carousel-item active">
+  <img src="./lukas/imgi_33_slider-2.jpg" class="d-block w-100" alt="...">
+  <div class="carousel-caption-custom"data-aos="fade-up"
+     data-aos-duration="3000">
+    <p>NEW TECHNOLOGY & BUILD</p>
+    <h2>WHEELS & TIRES</h2>
+    <h2>COLLECTIONS</h2>
+    <div class="but1">
+<button id="but1">SHOP NOW</button>
+</div>
+
+  </div>
+</div>
+
+<div class="carousel-item"data-aos="fade-up"
+     data-aos-duration="3000">
+  <img src="./lukas/imgi_34_slider-1 (1).jpg" class="d-block w-100" alt="...">
+  <div class="carousel-caption-custom">
+    <p>NEW TECHNOLOGY & BUILD</p>
+    <h2>WHEELS & TIRES</h2>
+    <h2>COLLECTIONS</h2>
+  <div class="but1">
+<button id="but1">SHOP NOW</button>
+</div>
+
+  </div>
+</div>
+   
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<div class="car"data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine">
+
+<div class="per">
+  <img src="./lukas/imgi_5_banner-1.jpg" alt="">
+</div>
+<div class="per1">
+  <img src="lukas/imgi_6_banner-2.jpg" alt="">
+</div>
+<div class="per2">
+  <img src="lukas/imgi_7_banner-3.jpg" alt="">
+</div>
+</div>
+
+
+<div class="laz">
+
+<div class="fre">
+  <h3>Free Home Delivery</h3>
+  <p>Provide free home delivery</p>
+  <p id="hi">for all product over $100</p>
+  <img id="jaz" src="lukas/imgi_8_icon-1.png" alt="">
+</div>
+
+
+
+
+
+
+<div class="fre1">
+  <h3>Quality Products</h3>
+  <p>We ensure our product</p>
+  <p id="hi1">quality all times</p>
+  <img id="jaz1" src="lukas/imgi_9_icon-2.png" alt="">
+</div>
+
+
+
+
+
+
+
+
+<div class="fre2">
+  <h3>Quality Products</h3>
+  <p>We ensure our product</p>
+  <p id="hi2">quality all times</p>
+  <img id="jaz2" src="lukas/imgi_10_icon-3.png" alt="">
+</div>
+
+</div>
+
+
+
+
+<div class="sell">
+  <h3>Best Seller</h3>
+  <p id="fil">All best seller product are now available for you and your can</p>
+  <p id="fil1">buy this product from here any time any where so sop now</p>
+</div>
+
+
+
+<div class="solid" data-aos="fade-up"
+     data-aos-duration="3000">
+
+<div class="sam">
+  <div class="wheel">
+    <img src="lukas/imgi_2_product-1.png" alt="Product Image" class="product-img">
+  </div>
+
+
+  <div class="rating">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+
+
+  <div class="aut">
+    <p id="cut">Auto Cluch & Brake</p><div class="si">
+    <p id="cut1">Price: <span id="spa">$165.00</span></p>
+        <button class="add-cart-btn">Add to Cart</button>
+        </div>
+  </div>
+
+  
+  <div class="action-icons">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-rotate"></i>
+    <i class="fa-solid fa-heart"></i>
+    <i class="fa-solid fa-eye"></i>
+  </div>
+</div>
+
+
+
+
+
+
+
+<div class="sam1">
+  <div class="wheel1">
+    <img src="lukas/imgi_4_product-3.png" alt="Product Image" class="product-img">
+  </div>
+
+
+  <div class="rating1">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+
+
+  <div class="aut1">
+    <p id="cut2">Leather Steering Wheel</p><div class="si">
+    <p id="cut3">Price: <span id="spa1">$615.00</span></p>
+        <button class="add-cart-btn">Add to Cart</button>
+        </div>
+  </div>
+
+  
+  <div class="action-icons1">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-rotate"></i>
+    <i class="fa-solid fa-heart"></i>
+    <i class="fa-solid fa-eye"></i>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+<div class="sam2">
+  <div class="wheel2">
+    <img src="lukas/imgi_11_product-4.png" alt="Product Image" class="product-img">
+  </div>
+
+
+  <div class="rating2">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+
+
+  <div class="aut2">
+    <p id="cut4">Hanging 4K Camera</p><div class="si">
+    <p id="cut5">Price: <span id="spa2">$65.00</span></p>
+        <button class="add-cart-btn">Add to Cart</button>
+        </div>
+  </div>
+
+  
+  <div class="action-icons2">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-rotate"></i>
+    <i class="fa-solid fa-heart"></i>
+    <i class="fa-solid fa-eye"></i>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+<div class="sam3">
+  <div class="wheel3">
+    <img src="lukas/imgi_3_product-2.png" alt="Product Image" class="product-img">
+  </div>
+
+
+  <div class="rating3">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+
+
+  <div class="aut3">
+    <p id="cut6">17 inch Rims 8 Lug</p><div class="si">
+    <p id="cut7">Price: <span id="spa2">$165.00</span></p>
+        <button class="add-cart-btn">Add to Cart</button>
+        </div>
+  </div>
+
+  
+  <div class="action-icons3">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-rotate"></i>
+    <i class="fa-solid fa-heart"></i>
+    <i class="fa-solid fa-eye"></i>
+  </div>
+</div>
+
+
+</div>
+
+
+<div class="dio"data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine">
+
+<div class="iop">
+
+<h2 id="ui">ALL KINDS OF PARTS THAT YOU</h2>
+<h2 id="uio">NEED CAN FIND HERE</h2>
+</div>
+<div class="but">
+<button id="but">SHOP NOW</button>
+</div><br>
+
+</div>
+
+
+
+
+<div class="kio"data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine"><br>
+  <div class="lia">
+    <img src="lukas/imgi_13_bg-car.png" alt="">
+  </div><br>
+  <div class="jia">
+    <div class="jia1">
+    <img src="lukas/imgi_14_banner-5.jpg" alt="">
+    </div>
+    <div class="jia2">
+    <img src="lukas/imgi_15_banner-6.jpg" alt="">
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+<div class="sell1">
+  <h3>All Of Our Products</h3>
+  <p id="fil1">All best seller product are now available for you and your can</p>
+  <p id="fil11">buy this product from here any time any where so sop now</p>
+</div>
+
+
+
+
+
+<div class="sold"data-aos="fade-up"
+     data-aos-duration="3000">
+
+
+
+<div class="sam10">
+  <div class="wheel10">
+    <img src="lukas/imgi_16_product-6.png" alt="Product Image" class="product-img">
+  </div>
+
+
+  <div class="rating10">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+
+
+  <div class="aut10">
+    <p id="cut10">Auto Cluch & Brake</p><div class="si2">
+    <p id="cut110">Price: <span id="spa">$165.00</span></p>
+    <button id="btn-1" class="add-cart-btn">Add Cart</button>
+    </div>
+  </div>
+
+  
+  <div class="action-icons10">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-rotate"></i>
+    <i class="fa-solid fa-heart"></i>
+    <i class="fa-solid fa-eye"></i>
+  </div>
+</div>
+
+
+
+
+
+
+
+<div class="sam111">
+  <div class="wheel111">
+    <img src="lukas/imgi_18_product-8.png" alt="Product Image" class="product-img">
+  </div>
+
+
+  <div class="rating111">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+
+
+  <div class="aut111">
+    <p id="cut211">Leather Steering <br><span id="whe">Wheel</span></p><div class="si2-1">
+    <p id="cut311">Price: <span id="spa111">$615.00</span></p>
+    <button id="btn-2" class="add-cart-btn">Add Cart</button>
+    </div>
+  </div>
+
+  
+  <div class="action-icons111">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-rotate"></i>
+    <i class="fa-solid fa-heart"></i>
+    <i class="fa-solid fa-eye"></i>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+<div class="sam212">
+  <div class="wheel212">
+    <img src="lukas/imgi_17_product-7.png" alt="Product Image" class="product-img">
+  </div>
+
+
+  <div class="rating212">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+
+
+  <div class="aut212">
+    <p id="cut412">Hanging 4K Camera</p>
+    <p id="cut512">Price: <span id="spa212">$65.00</span></p><div class="si2-2">
+      <button id="btn-3" class="add-cart-btn">Add Cart</button>
+      </div>
+  </div>
+
+  
+  <div class="action-icons212">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-rotate"></i>
+    <i class="fa-solid fa-heart"></i>
+    <i class="fa-solid fa-eye"></i>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+<div class="sam313">
+  <div class="wheel313">
+    <img src="lukas/imgi_21_product-10.png" alt="Product Image" class="product-img">
+  </div>
+
+
+  <div class="rating313">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+
+
+  <div class="aut313">
+    <p id="cut613">17 inch Rims 8 Lug</p><div class="si2-3">
+    <p id="cut713">Price: <span id="spa313">$165.00</span></p>
+     <button id="btn-4g" class="add-cart-btn">AddCart</button>
+     </div>
+  </div>
+
+  
+  <div class="action-icons313">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-rotate"></i>
+    <i class="fa-solid fa-heart"></i>
+    <i class="fa-solid fa-eye"></i>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<div class="sam1111">
+  <div class="wheel1111">
+    <img src="lukas/imgi_22_product-11.png" alt="Product Image" class="product-img">
+  </div>
+
+
+  <div class="rating1111">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+
+
+  <div class="aut1111">
+    <p id="cut21111">Locking Hub <br><span id="whe1">Diagram</span></p><div class="si2-4">
+    <p id="cut3111">Price: <span id="spa111">$165.00</span></p>
+      <button id="btn-5g" class="add-cart-btn">Add Cart</button>
+      </div>
+  </div>
+
+  
+  <div class="action-icons1111">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-rotate"></i>
+    <i class="fa-solid fa-heart"></i>
+    <i class="fa-solid fa-eye"></i>
+  </div>
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="sold2"data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1500">
+
+
+
+<div class="sam100">
+  <div class="wheel100">
+    <img src="lukas/imgi_23_product-13.png" alt="Product Image" class="product-img">
+  </div>
+
+
+  <div class="rating100">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+
+
+  <div class="aut100">
+    <p id="cut100">Hanging 4K Camera</p><div class="si2-5">
+    <p id="cut200">Price: <span id="spa100">$165.00</span></p>
+     <button id="btn-6g" class="add-cart-btn">Add Cart</button>
+     </div>
+  </div>
+
+  
+  <div class="action-icons100">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-rotate"></i>
+    <i class="fa-solid fa-heart"></i>
+    <i class="fa-solid fa-eye"></i>
+  </div>
+</div>
+
+
+
+
+
+
+
+<div class="sam1111">
+  <div class="wheel1111">
+    <img src="lukas/imgi_20_product-14.png" alt="Product Image" class="product-img">
+  </div>
+
+
+  <div class="rating1111">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+
+
+  <div class="aut11111">
+    <p id="cut2111">17 inch Rims 8 Lug</p><div class="si2-6">
+    <p id="cut3111">Price: <span id="spa11">$615.00</span></p>
+      <button id="btn-7g" class="add-cart-btn">Add Cart</button>
+      </div>
+  </div>
+
+  
+  <div class="action-icons1111">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-rotate"></i>
+    <i class="fa-solid fa-heart"></i>
+    <i class="fa-solid fa-eye"></i>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+<div class="sam2121">
+  <div class="wheel2121">
+    <img src="lukas/imgi_25_product-15.png" alt="Product Image" class="product-img">
+  </div>
+
+
+  <div class="rating2121">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+
+
+  <div class="aut2121">
+    <p id="cut4121">Hanging 4K Camera</p><div class="si2-7">
+    <p id="cut5121">Price: <span id="spa2121">$65.00</span></p>
+        <button id="btn-8g" class="add-cart-btn">Add Cart</button>
+        </div>
+  </div>
+
+  
+  <div class="action-icons2121">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-rotate"></i>
+    <i class="fa-solid fa-heart"></i>
+    <i class="fa-solid fa-eye"></i>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+<div class="sam313">
+  <div class="wheel313">
+    <img src="lukas/imgi_24_product-12.png" alt="Product Image" class="product-img">
+  </div>
+
+
+  <div class="rating313">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+
+
+  <div class="aut313">
+    <p id="cut613">Auto Clutch & Brake</p><div class="si2-8">
+    <p id="cut713">Price: <span id="spa313">$165.00</span></p>
+            <button id="btn-9g" class="add-cart-btn">Add Cart</button>
+            </div>
+  </div>
+
+  
+  <div class="action-icons313">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-rotate"></i>
+    <i class="fa-solid fa-heart"></i>
+    <i class="fa-solid fa-eye"></i>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<div class="sam11111">
+  <div class="wheel11111">
+    <img src="lukas/imgi_19_product-9.png" alt="Product Image" class="product-img">
+  </div>
+
+
+  <div class="rating11111">
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+    <i class="fa-solid fa-star"></i>
+  </div>
+
+
+  <div class="aut11111">
+    <p id="cut211111">Leather Steering <br><span id="whe11">Wheel</span></p><div class="si2-9">
+    <p id="cut31111">Price: <span id="spa111">$615.00</span></p>
+            <button id="btn-10g" class="add-cart-btn">Add Cart</button>
+            </div>
+
+  </div>
+
+  
+  <div class="action-icons11111">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-rotate"></i>
+    <i class="fa-solid fa-heart"></i>
+    <i class="fa-solid fa-eye"></i>
+  </div>
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="pindi"data-aos="fade-up"
+     data-aos-duration="3000">
+  <div class="laval">
+    <img src="lukas/imgi_26_wheels.png" alt="">
+  </div>
+
+  <div class="minus">
+    <h2>FLASH DEALS</h2>
+    <p>HURRY UP AND GET 25% DISCOUNT</p>
+    <button>ADD TO CART</button>
+
+    <!-- ✅ Countdown abhi isi ke neeche hai -->
+    <div class="countdown">
+      <div class="time-box">
+        <span class="num">00</span>
+        <span class="label">Day</span>
+      </div>
+      <div class="time-box">
+        <span class="num">00</span>
+        <span class="label">Hours</span>
+      </div>
+      <div class="time-box">
+        <span class="num">00</span>
+        <span class="label">Minute</span>
+      </div>
+      <div class="time-box">
+        <span class="num">00</span>
+        <span class="label">Second</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+<div class="power"data-aos="flip-left"
+     data-aos-easing="ease-out-cubic"
+     data-aos-duration="2000">
+  <img src="lukas/imgi_37_newsletter-bg.jpg" alt="">
+  <div class="tak"> 
+     <p>SPECIAL <span style="color: #eeb644;">OFFER</span> FOR SUBSCRIPTION</p>
+     <h3>GET INSTANT DISCOUNT FOR</h3>
+     <h3 id="power">MEMBERSHIP</h3>
+     <p id="key">Subscribe our newsletter and all latest news of our</p>
+     <p id="cover">latest product, promotion and offers</p>
+     <div class="inp">
+      <input type="text" placeholder="Enter your email here">
+       <button id="ooo">SUBMIT</button>
+     </div>
+  </div>
+
+</div>
+
+
+
+
+<div class="junh" data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine">
+  <img src="lukas/brand-1.webp" alt="">
+  <img src="lukas/brand-2.webp" alt="">
+  <img src="lukas/brand-3.webp" alt="">
+  <img src="lukas/brand-4.webp" alt="">
+  <img src="lukas/brand-5.webp" alt="">
+</div>
+
+
+
+
+
+<div class="footer" data-aos="fade-up"
+     data-aos-anchor-placement="bottom-bottom"><br>
+  <div class="yrd">
+    <img src="lukas/imgi_32_logo-light.png" alt="">
+  </div>
+  <div class="pera">
+    <p>Lukas is the best parts shop for your</p>
+    <p id="frt">car accessories. What kind of parts</p>
+    <p id="fry">do you need you can get here soluta</p>
+    <p id="uip">nobis</p>
+  </div>
+
+  <div class="nabar">
+    <ul>
+      <li><a href="#">Information</a></li>
+      <li><a href="#">Quicklink</a></li>
+      <li><a href="#">Support</a></li>
+      <li><a href="#">Store Information</a></li>
+    </ul>
+  </div>
+
+
+
+    <div class="wok">
+    <p>Our company</p>
+    <p id="frt1">Contact us</p>
+    <p id="fry1">Our services</p>
+    <p id="uip1">Why We?</p>
+    <p id="bio">Careers</p>
+  </div>
+
+
+
+     <div class="wok1">
+    <p>About</p>
+    <p id="frt2">Blog</p>
+    <p id="fry2">Shop</p>
+    <p id="uip2">Cart</p>
+    <p id="bio1">Contact</p>
+  </div>
+
+
+
+    <div class="wok2">
+    <p>Blog</p>
+    <p id="frt3">Contact</p>
+    <p id="fry3">Return Policy</p>
+    <p id="uip3">Online Support</p>
+    <p id="bio2">Money Back</p>
+  </div>
+
+
+  <div class="wok3">
+    <p>2005 Stokes Isle Apartment. 896,</p>
+    <p id="frt4">Washington 10010, USA</p>
+    <p id="fry4">https://example.com</p>
+    <p id="uip4">(+68) 120034509</p>
+  </div>
+
+
+</div>
+
+
+
+<div class="black"><br>
+  <p>© Lukas, 2025 . Made With <i class="fa-solid fa-heart" style="color: #e20808;"></i> by HasThemes</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<script src="js.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</html>
