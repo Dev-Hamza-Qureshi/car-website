@@ -1,10 +1,13 @@
-// Mobile menu toggle
-   const menuToggle = document.getElementById("menu-toggle");
-    const navbar = document.getElementById("navbar");
+const menuToggle = document.getElementById("menu-toggle");
+const navbar = document.getElementById("navbar");
 
-    menuToggle.addEventListener("click", function () {
-      navbar.classList.toggle("active");
-    });
+menuToggle.addEventListener("click", () => {
+  navbar.classList.toggle("active");
+  });
+
+
+  
+
 
 // Dropdown menu functionality
   const dropdowns = document.querySelectorAll(".dropdown > a");
@@ -307,6 +310,12 @@ class ShoppingCart {
   }
 }
 
+setTimeout(() => {
+  console.log("Adding test item...");
+  cart.addTestItem();
+}, 1000);
+
+
 // Initialize cart when page loads
 let cart;
 window.addEventListener('load', () => {
@@ -341,7 +350,7 @@ style.textContent = `
       opacity: 0;
       transform: translateX(100%);
     }
-    to {
+    to {    
       opacity: 1;
       transform: translateX(0);
     }

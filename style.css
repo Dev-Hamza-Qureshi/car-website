@@ -376,7 +376,7 @@
 }
 
 .loader {
-  animation: spin 0.8s linear infinite;
+  animation: spin 0.4s linear infinite;
 
 }
 
@@ -427,7 +427,7 @@
       transition: transform 0.2s ease, color 0.2s ease;
     }
     .nav-icons a:hover { transform: translateY(-3px); color: brown; }
-    .menu-toggle { display: none; font-size: 22px; cursor: pointer; }
+    .menu-toggle { display: none; font-size: 22px; cursor: pointer; z-index: 1100;}
 
  @media (max-width: 768px) {
   .navbar {
